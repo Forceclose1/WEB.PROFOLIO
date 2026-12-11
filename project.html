@@ -591,4 +591,22 @@
         modalTitle.textContent = btn.getAttribute("data-title");
         modalDesc.textContent = btn.getAttribute("data-desc");
         modalTools.textContent = btn.getAttribute("data-tools");
-        modalSteps.textContent = btn.getAttribute("da
+        modalSteps.textContent = btn.getAttribute("data-steps");
+        modalResult.textContent = btn.getAttribute("data-result");
+        modal.classList.add("open");
+      });
+    });
+
+    closeModalBtn.addEventListener("click", () => {
+      modal.classList.remove("open");
+    });
+
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) {
+        modal.classList.remove("open");
+      }
+    });
+  </script>
+</body>
+</html>
+
